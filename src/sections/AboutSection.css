@@ -1,0 +1,262 @@
+.intr-about {
+  position: relative;
+  z-index: 2;
+  width: 100%;
+  background-color: #ffffff;
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  align-items: center;
+  overflow: hidden;
+}
+
+.intr-about.is-mobile {
+  padding: 10px;
+}
+
+.intr-about-inner {
+  width: 100%;
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  align-items: flex-start;
+}
+
+.intr-about.is-mobile .intr-about-inner {
+  flex-direction: column-reverse;
+}
+
+.intr-about-left {
+  width: 50%;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 303px;
+}
+
+.intr-about.is-tablet .intr-about-left {
+  gap: 200px;
+}
+
+.intr-about.is-mobile .intr-about-left {
+  width: 100%;
+  gap: 0px;
+  padding: 39px 0px;
+}
+
+.intr-about-heading-box {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: flex-start;
+  gap: 10px;
+  padding: 20px 32px 0px 42px;
+}
+
+.intr-about.is-mobile .intr-about-heading-box {
+  display: none;
+}
+
+.intr-about-spaces {
+  font-family: var(--font-display);
+  font-size: 146px;
+  font-weight: 500;
+  line-height: 1;
+  color: #000000;
+  display: flex;
+}
+
+.intr-about.is-tablet .intr-about-spaces {
+  font-size: 98px;
+}
+
+.intr-about-subline {
+  width: 100%;
+  text-align: right;
+  font-family: var(--font-display);
+  font-size: 19px;
+  font-weight: 400;
+  line-height: 1;
+  color: #000000;
+  padding-right: 160px;
+}
+
+.intr-about-char {
+  display: inline-block;
+}
+
+.intr-about-left-img-wrap {
+  width: 517px;
+  height: 468px;
+  overflow: hidden;
+}
+
+.intr-about.is-tablet .intr-about-left-img-wrap {
+  width: 374px;
+  height: 338px;
+}
+
+.intr-about.is-mobile .intr-about-left-img-wrap {
+  width: 100%;
+  height: 335px;
+}
+
+.intr-about-left-img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.intr-about-right {
+  width: 50%;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: flex-end;
+  gap: 77px;
+}
+
+.intr-about.is-tablet .intr-about-right {
+  gap: 48px;
+}
+
+.intr-about.is-mobile .intr-about-right {
+  width: 100%;
+  gap: 50px;
+}
+
+.intr-about-copy-block {
+  width: 600px;
+  max-width: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: flex-end;
+  gap: 18px;
+  padding: 44px 20px 44px 16px;
+}
+
+.intr-about.is-tablet .intr-about-copy-block {
+  padding: 32px 20px 24px 16px;
+}
+
+.intr-about.is-mobile .intr-about-copy-block {
+  width: 100%;
+  align-items: flex-end;
+  gap: 12px;
+  padding: 9px 20px 9px 16px;
+}
+
+.intr-about-paragraph {
+  font-family: var(--font-display);
+  font-size: 17px;
+  font-weight: 400;
+  line-height: 20.4px;
+  text-align: left;
+  color: #000000;
+}
+
+.intr-about.is-mobile .intr-about-paragraph {
+  font-size: 10px;
+  line-height: 12px;
+}
+
+.intr-about-cta-wrap {
+  display: flex;
+  justify-content: flex-end;
+}
+
+.intr-about-right-bottom {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 24px;
+}
+
+.intr-about-right-img-wrap {
+  width: 100%;
+  height: 501px;
+  overflow: hidden;
+}
+
+.intr-about.is-tablet .intr-about-right-img-wrap {
+  height: 360px;
+}
+
+.intr-about.is-mobile .intr-about-right-img-wrap {
+  height: 207px;
+}
+
+.intr-about-right-img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.intr-about-stats {
+  width: 100%;
+  display: flex;
+  flex-direction: row;
+  justify-content: flex-end;
+  align-items: center;
+  gap: 9px;
+}
+
+.intr-about-stat-item {
+  width: 234px;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: flex-start;
+  gap: 10px;
+}
+
+.intr-about.is-tablet .intr-about-stat-item {
+  width: 165px;
+}
+
+.intr-about.is-mobile .intr-about-stat-item {
+  flex: 1 0 0;
+  width: auto;
+  gap: 6px;
+}
+
+.intr-about-stat-num {
+  font-family: var(--font-display);
+  font-size: 60px;
+  font-weight: 600;
+  line-height: 72px;
+  letter-spacing: -1.2px;
+  color: #000000;
+}
+
+.intr-about.is-tablet .intr-about-stat-num {
+  font-size: 42px;
+  line-height: 50px;
+}
+
+.intr-about.is-mobile .intr-about-stat-num {
+  font-size: 27px;
+  line-height: 32.4px;
+  letter-spacing: -0.54px;
+}
+
+.intr-about-stat-label {
+  font-family: var(--font-display);
+  font-size: 16px;
+  font-weight: 400;
+  line-height: 24px;
+  color: #000000;
+}
+
+.intr-about.is-tablet .intr-about-stat-label {
+  font-size: 13px;
+  line-height: 18px;
+}
+
+.intr-about.is-mobile .intr-about-stat-label {
+  font-size: 11px;
+  line-height: 12.1px;
+}

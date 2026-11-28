@@ -1,0 +1,41 @@
+:root {
+  /* Core Surfaces & Neutrals */
+  --color-white: #ffffff;
+  --color-cream: #fffcf7;
+  --color-black: #000000;
+  --color-slate-cta: #252e3d;
+  --color-slate-arrow: #2c3647;
+  --color-gray-hero-sub: #d1d1d1;
+  --color-gray-service-sub: #f5f5f5;
+  --color-gray-hover-nav: #969696;
+  --color-border-hairline: rgba(0, 0, 0, 0.12);
+  --color-white-66: rgba(255, 255, 255, 0.66);
+  --color-white-69: rgba(255, 255, 255, 0.69);
+  --color-white-74: rgba(255, 255, 255, 0.74);
+  --color-white-57: rgba(255, 255, 255, 0.57);
+  --color-black-46: rgba(0, 0, 0, 0.46);
+  --color-black-43: rgba(0, 0, 0, 0.43);
+  --color-black-47: rgba(0, 0, 0, 0.47);
+  --color-scrim-hero: rgba(0, 0, 0, 0.39);
+
+  /* Typography */
+  --font-display: 'Inter Display', 'Inter', sans-serif;
+  --font-body: 'Inter', 'Inter Display', sans-serif;
+  --font-partner-serif: 'Instrument Serif', serif;
+  --font-partner-koulen: 'Koulen', sans-serif;
+  --font-partner-orbitron: 'Orbitron', sans-serif;
+  --font-partner-quicksand: 'Quicksand', sans-serif;
+
+  /* Radius */
+  --radius-pill: 106px;
+  --radius-btn: 100px;
+  --radius-nav-open: 17px;
+  --radius-card: 10px;
+  --radius-media: 8px;
+
+  /* Shadows & Glass */
+  --shadow-nav-pill:
+    0px 0px 0px 0.5px rgba(255, 255, 255, 0.21),
+    0px 5px 10px 0px rgba(12, 16, 20, 0.2),
+    0px -6px 12px -6px rgba(255, 255, 255, 0.15);
+}

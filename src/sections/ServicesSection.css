@@ -1,0 +1,230 @@
+.intr-services-sec {
+  position: relative;
+  z-index: 2;
+  width: 100%;
+  background-color: #000000;
+  color: #ffffff;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  padding: 100px 30px 48px 30px;
+  overflow: hidden;
+}
+
+.intr-services-sec.is-mobile {
+  gap: 21px;
+  padding: 30px 10px 0px 10px;
+}
+
+.intr-services-top {
+  width: 100%;
+  max-width: 1380px;
+  height: 165px;
+  padding: 0px 10px;
+  display: flex;
+  flex-direction: row;
+  align-items: flex-start;
+  justify-content: space-between;
+}
+
+.intr-services-sec.is-mobile .intr-services-top {
+  height: auto;
+  flex-direction: column;
+  gap: 22px;
+}
+
+.intr-services-thumb-wrap {
+  width: 290px;
+  height: 165px;
+  overflow: hidden;
+}
+
+.intr-services-sec.is-mobile .intr-services-thumb-wrap {
+  width: 350px;
+  max-width: 100%;
+  height: 199px;
+}
+
+.intr-services-thumb-img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.intr-services-lead-col {
+  width: 789px;
+  max-width: 60%;
+}
+
+.intr-services-sec.is-mobile .intr-services-lead-col {
+  width: 100%;
+  max-width: 100%;
+}
+
+.intr-services-lead-text {
+  font-family: var(--font-display);
+  font-size: 16px;
+  font-weight: 500;
+  line-height: 19.2px;
+  color: #ffffff;
+}
+
+.intr-services-sec.is-mobile .intr-services-lead-text {
+  font-size: 11px;
+  font-weight: 400;
+  line-height: 13.2px;
+}
+
+.intr-services-list-outer {
+  width: 100%;
+  max-width: 1380px;
+  padding: 24px 0px;
+}
+
+.intr-services-list {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+}
+
+.intr-service-row {
+  position: relative;
+  width: 100%;
+  height: 139px;
+  padding: 50px 0px;
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: space-between;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.14);
+  overflow: hidden;
+  cursor: pointer;
+}
+
+.intr-services-sec.is-mobile .intr-service-row {
+  padding: 17px;
+  border-bottom: none;
+}
+
+.intr-service-row-bg {
+  position: absolute;
+  inset: 0;
+  z-index: 0;
+  pointer-events: none;
+}
+
+.intr-service-row-bg-img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.intr-service-row-bg-overlay {
+  position: absolute;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.45);
+}
+
+.intr-service-row-content {
+  position: relative;
+  z-index: 2;
+  width: 100%;
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: space-between;
+  gap: 24px;
+}
+
+.intr-service-row-left {
+  display: flex;
+  flex-direction: row;
+  align-items: baseline;
+  gap: 48px;
+  flex: 1 0 0;
+}
+
+.intr-service-row.is-active .intr-service-row-left {
+  gap: 24px;
+}
+
+.intr-services-sec.is-tablet .intr-service-row-left {
+  gap: 20px;
+}
+
+.intr-services-sec.is-mobile .intr-service-row-left {
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 6px;
+}
+
+.intr-service-title {
+  font-family: var(--font-display);
+  font-size: 28px;
+  font-weight: 400;
+  line-height: 33.6px;
+  color: rgba(255, 255, 255, 0.69);
+  white-space: nowrap;
+  transition: color 0.3s ease;
+}
+
+.intr-service-row.is-active .intr-service-title {
+  color: #ffffff;
+}
+
+.intr-services-sec.is-mobile .intr-service-title {
+  font-size: 20px;
+  line-height: 24px;
+}
+
+.intr-service-subtitle {
+  font-family: var(--font-display);
+  font-size: 14px;
+  font-weight: 200;
+  line-height: 16.8px;
+  color: #f5f5f5;
+}
+
+.intr-services-sec.is-mobile .intr-service-subtitle {
+  font-size: 9px;
+  font-weight: 300;
+  line-height: 10.8px;
+}
+
+.intr-service-desc {
+  width: 390px;
+  max-width: 34%;
+  font-family: var(--font-display);
+  font-size: 13px;
+  font-weight: 300;
+  line-height: 16px;
+  color: #ffffff;
+}
+
+.intr-services-sec.is-tablet .intr-service-desc {
+  display: none;
+}
+
+.intr-service-icon-btn {
+  position: relative;
+  width: 40px;
+  height: 40px;
+  border-radius: 1000px;
+  border: 1px solid rgba(255, 255, 255, 0.25);
+  overflow: hidden;
+  flex-shrink: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.intr-service-arrow {
+  position: absolute;
+  width: 25px;
+  height: 25px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
